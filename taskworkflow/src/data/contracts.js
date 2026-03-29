@@ -1,0 +1,20 @@
+// data/contracts.js
+export const VIEWS = {
+  LIST: 'LIST',
+  CREATE: 'CREATE',
+  WORKFLOW: 'WORKFLOW',
+};
+
+export const STATUSES = {
+  BACKLOG: 'BACKLOG',
+  IN_PROGRESS: 'IN_PROGRESS',
+  REVIEW: 'REVIEW',
+  DONE: 'DONE',
+};
+
+export const STATUS_ORDER = [
+  STATUSES.BACKLOG,
+  STATUSES.IN_PROGRESS,
+  STATUSES.REVIEW,
+  STATUSES.DONE,
+];
